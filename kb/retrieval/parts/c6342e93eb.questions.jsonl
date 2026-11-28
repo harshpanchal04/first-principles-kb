@@ -1,0 +1,3 @@
+{"q_id": "c6342e93eb-q1", "talk_id": "c6342e93eb", "difficulty": "medium", "type": "mechanism", "prompt": "How does the proxy design make it hard for Google to link a user's requests to one identity, and what does the user's browser still send directly?"}
+{"q_id": "c6342e93eb-q2", "talk_id": "c6342e93eb", "difficulty": "medium", "type": "boundary", "prompt": "Which kinds of Google requests does the design route through the proxy, and which kinds stay on the direct path?"}
+{"q_id": "c6342e93eb-q3", "talk_id": "c6342e93eb", "difficulty": "hard", "type": "contrast", "prompt": "How do signed messages and MAC-authenticated messages differ in who can prove authorship to a third party?"}

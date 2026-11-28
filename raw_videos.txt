@@ -1,0 +1,759 @@
+53:22 | Ruby Conf 12 - Y Not- Adventures in Functional Programming by Jim Weirich | Confreaks
+49:55 | How Python was Shaped by leaky Internals, Armin Ronacher, Flask framework | Видео с мероприятий {speach!
+25:06 | "Making Impossible States Impossible" by Richard Feldman | elm-conf
+40:20 | "Testing Distributed Systems w/ Deterministic Simulation" by Will Wilson | Strange Loop Conference
+1:02:26 | Solving Problems the Clojure Way - Rafal Dittwald | Clojure/north
+19:10 | Velocity NY 2013: Richard Cook, "Resilience In Complex Adaptive Systems" | O'Reilly
+57:19 | Republic, Lost | Lawrence Lessig | Talks at Google | Talks at Google
+1:07:26 | Alan Kay - Normal Considered Harmful | powerfuloutlet
+37:37 | RailsConf 2016 - Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson | Confreaks
+42:50 | Defcon 18 Changing threats to privacy Moxie Marlinspike Part | killab66661
+1:03:31 | Brian Goetz - Stewardship: the Sobering Parts | ClojureTV
+49:15 | Erlang Factory 2014 - That's 'Billion' with a 'B': Scaling to the Next Level at WhatsApp | Erlang Solutions
+17:33 | Alan Kay's tribute to Ted Nelson at "Intertwingled" Festival | TheTedNelson
+45:55 | Ruby Conf 12 - Boundaries by Gary Bernhardt | Confreaks
+58:39 | Tim Ewald - Clojure: Programming with Hand Tools | ClojureTV
+1:06:20 | USENIX ATC '21/OSDI '21 Joint Keynote Address-It's Time for Operating Systems to Rediscover Hardware | USENIX
+59:57 | Personal Growth Series: Dr. William Dement on Healthy Sleep and Optimal Perfo... | Google TechTalks
+57:38 | Clasp: Common Lisp using LLVM and C++ for Molecular Metaprogramming | Google TechTalks
+18:41 | Refterm Lecture Part 1 - Philosophies of Optimization | Molly Rocket
+1:37:22 | Siggraph2019 Geometric Algebra | Bivector
+1:37:45 | Alan Kay: Doing with Images Makes Symbols (Full Version) | Kenneth Friedman
+52:11 | Václav Smil at Driva Climate Investment Meeting 2019 | Nysnø Klimainvesteringer
+59:23 | 28c3: The Science of Insecurity | 28c3
+1:07:22 | Invited Talk - Guy Steele | ClojureTV
+49:47 | DEF CON 25 - John Sotos - Genetic Diseases to Guide Digital Hacks of the Human Genome | DEFCONConference
+36:42 | Bottom Up vs Top Down Design in Clojure - Mark Bastian | ClojureTV
+1:14:56 | 27C3: Adventures in analyzing Stuxnet (Bruce Dang from Microsoft) | basti0007
+48:02 | BlackHat USA 2011: SSL And The Future Of Authenticity | Christiaan008
+1:04:53 | Jim Keller: Moore’s Law is Not Dead | UC Berkeley EECS
+51:36 | Conflict Resolution for Eventual Consistency • Martin Kleppmann • GOTO 2016 | GOTO Conferences
+1:04:53 | Julia: to Lisp or not to Lisp? | European Lisp Symposium
+7:15 | 7 minutes of Pharo Smalltalk for Rubyists | Avdi Grimm
+46:19 | Break Me00 The MoVfuscator Turning mov into a soul crushing RE nightmare Christopher Domas | Adrian Crenshaw
+1:01:45 | A Talk Near the Future of Python (a.k.a., Dave live-codes a WebAssembly Interpreter) | David Beazley
+14:34 | Blockchains Are a Bad Idea (James Mickens) | HBS Digital Initiative
+51:22 | Principles of Technology Leadership | Bryan Cantrill | Monktoberfest 2017 | RedMonk Tech Events
+54:14 | Zig: A programming language designed for robustness, optimality, and clarity –  Andrew Kelley | Recurse Center
+40:13 | "Programming a 144-computer chip to minimize power" - Chuck Moore (2013) | Strange Loop Conference
+41:06 | "Unison: a new distributed programming language" by Paul Chiusano | Strange Loop Conference
+58:05 | Guarding Against Physical Attacks: The Xbox One Story — Tony Chen, Microsoft | Platform Security Summit
+54:53 | Miguel de Icaza: Swift Godot: Fixing the Multi-million dollar mistake #GodotCon2023 | Godot Engine
+51:40 | Domain Modeling Made Functional - Scott Wlaschin | NDC Conferences
+39:21 | Functional Composition - Chris Ford | ClojureTV
+27:33 | MountainWest RubyConf 2013 Devs and Depression by Greg Baugues | Confreaks
+54:35 | Cybersecurity as Realpolitik by Dan Geer presented at Black Hat USA 2014 | Black Hat
+5:43 | The EU Has Orbits, and the UK Fell Out of All of Them | CGP Grey
+1:32:08 | Theory and Practice of Cryptography | Google TechTalks
+1:21:16 | A New Way to look at Networking | Google
+1:31:53 | Gwynne Dyer -- Geopolitics in a Hotter World | The University of British Columbia
+1:12:41 | Chris McCord - Keynote: Phoenix LiveView - Interactive Apps without Javascript - ElixirConf EU 2019 | Code Sync
+3:25 | Emacs Rocks! Episode 14: Paredit | emacsrocks
+7:16 | Unix and Google | FOAM
+21:40 | Darius Kazemi, Tiny Subversions - XOXO Festival (2014) | XOXO Festival
+1:06:00 | CppCon 2017: Juan Pedro Bolivar Puente “Postmodern immutable data structures” | CppCon
+41:18 | "Voice Driven Development: Who needs a keyboard anyway?" by Emily Shea | Strange Loop Conference
+1:45:47 | Bryan Cantrill on Jails and Solaris Zones | PapersWeLove
+58:02 | How to Invent the Future I - Stanford CS183F: Startup School | Stanford Online
+54:12 | OOPSLA Conference: Growing a Language | Computer History Museum
+7:10 | What People Get Wrong About Dense Urban Living | Oh The Urbanity!
+13:29 | !!Con 2016 - How I Code and Use a Computer at 1,000 WPM!! By Sina Bahram | Confreaks
+39:58 | "Production Prolog" by Michael Hendricks | Strange Loop Conference
+1:55:54 | [HOPE X] Elevator Hacking: From the Pit to the Penthouse | themarimbaincident
+1:21:13 | C++ and Beyond 2012: Herb Sutter - atomic Weapons 1 of 2 | alexsmail
+1:31:14 | CppCon 2017: Titus Winters “C++ as a "Live at Head" Language” | CppCon
+47:16 | "The Hard Parts of Open Source" by Evan Czaplicki | Strange Loop Conference
+4:51 | VisiData Lightning Demo at PyCascades 2018 | Saul Pwanson
+1:16:55 | Joe Armstrong & Alan Kay - Joe Armstrong interviews Alan Kay | Erlang Solutions
+48:00 | Monktoberfest 2016: Bryan Cantrill - Oral Tradition in Software Engineering | RedMonk Tech Events
+46:06 | Gtk to Qt - a strange journey [linux.conf.au 2014] | Konstantin Bläsi
+2:03:12 | Co-dfns Live Stream: Compiler Design and Architecture | Aaron Hsu (arcfide)
+45:38 | BlueHat IL 2019 - Andrew "bunnie" Huang - Supply Chain Security: "If I were a Nation State...” | Microsoft Israel R&D Center
+48:39 | 4 2 1 Christopher Domas The future of RE Dynamic Binary Visualization | Adrian Crenshaw
+1:05:25 | Robocalypse Now: Using Deep Learning to Combat Cheating in Counter-Strike: Global Offensive | GDC Festival of Gaming
+56:27 | In Search of Tomorrow | Berkeley Institute for Data Science (BIDS)
+4:57 | Rich Hickey rants about HttpServletRequest in 1080p: Death By Specificity from Clojure Made Simple | Fred Overflow
+30:46 | Alex Evans at Umbra Ignite 2015: Learning From Failure | Media Molecule
+40:02 | 38C3 - From Silicon to Sovereignty: How Advanced Chips are Redefining Global Dominance | media.ccc.de
+58:23 | Evan Czaplicki - Let's be mainstream! User focused design in Elm - Curry On | Curry On!
+1:56:07 | Eric Bier Demonstrates Cedar | Computer History Museum
+34:00 | User-level threads....... with threads. - Paul Turner - Google | Linux Plumbers Conference
+35:24 | The Unreasonable Effectiveness of Multiple Dispatch | Stefan Karpinski | JuliaCon 2019 | The Julia Programming Language
+45:11 | Stevey's Tech Talk E39 -- A guided tour of Emacs | Steve Yegge
+1:01:59 | TigerStyle! (Or How To Design Safer Systems in Less Time) by Joran Dirk Greef | TigerBeetle
+6:22 | Interactive programming Flappy Bird in ClojureScript | Bruce Hauman
+56:22 | Bret Victor - The Humane Representation of Thought | Colin McDonnell
+1:10:23 | Civil War General-Purpose Computing | Cory Doctorow | Talks at Google | Talks at Google
+52:09 | I Like Notebooks | Jeremy Howard
+1:27:10 | Jancovici : Can we save energy, jobs and growth at the same time ? 08/01/2018 | Jean-Marc Jancovici
+21:16 | Emacs + org-mode + python in reproducible research; SciPy 2013 Presentation | Enthought
+1:07:43 | 2016 - On The Shoulders Of Giants - Damian Conway | The Perl and Raku Conference - Greenville, SC 2026
+2:53 | Amiga Hardware Programming 1 - Use the Assembler and wait for left click | ScoopexUs
+27:13 | Robust-first computing: Demon Horde Sort (full version) | Dave Ackley
+34:55 | "Outperforming Imperative with Pure Functional Languages" by Richard Feldman | Strange Loop Conference
+1:31:05 | Bryan Cantrill from Joyent on Manta: internet-facing object storage facility that features compute | AI Council
+58:36 | Advanced Topics in Programming Languages: A Lock-Free Hash Table | GoogleTalksArchive
+38:53 | ElixirConf 2018 - Docker and OTP Friends or Foes - Daniel Azuma | ElixirConf
+56:30 | How to Invent the Future II - Stanford CS183F: Startup School | Stanford Online
+19:12 | Taking Vector Transposes Seriously | Jiahao Chen | JuliaCon 2017 | The Julia Programming Language
+1:00:56 | RailsConf 09: Robert Martin, "What Killed Smalltalk Could K | O'Reilly
+50:01 | Simplicity Ain't Easy - Stuart Halloway | ClojureTV
+1:26:02 | Stanford Seminar - The Soul of a New Machine: Rethinking the Computer | Stanford Online
+1:07:02 | Stanford Lecture: Don Knuth—"A Conjecture That Had To Be True" (2017) | Stanford Online
+9:43 | A Sudoku Solver in APL | Dyalog
+23:38 | Interactive notebooks ~ Pluto.jl | Fons van der Plas | JuliaCon 2020 | The Julia Programming Language
+52:29 | "I See What You Mean" by Peter Alvaro | Strange Loop Conference
+1:01:46 | GigCityElixir23 - Bryan Hunter | Groxio
+52:06 | K Lars Lohn - Keynote - PyCon 2016 | PyCon 2016
+40:55 | "Controlling Time and Space: understanding the many formulations of FRP" by Evan Czaplicki | Strange Loop Conference
+22:02 | ORCA Sequencer Intro (Experimental Livecoding!) | Allieway Audio
+28:19 | Bitcoin 2012 London: Mike Hearn | Independent POV
+1:12:02 | Java on a 1000 Cores - Tales of Hardware / Software CoDesign | Google TechTalks
+40:58 | Pete Hunt: React - Rethinking Best Practices (updated) - JSConf.Asia 2013 | JSConf
+55:53 | Michael Stonebraker | Big Data is (at least) Four Different Problems | Michigan Engineering
+46:37 | Zebras All the Way Down - Bryan Cantrill, Uptime 2017 | Code & Supply
+43:50 | Founder School Session: The Future Doesn't Have to Be Incremental | DEMO
+54:01 | You Suck at Excel - Joel Spolsky (Reupload) | Cool Bug Facts
+40:20 | "Shen: A Sufficiently Advanced Lisp" by Aditya Siram | Strange Loop Conference
+1:41:38 | Mock Interview with Shawn McGrath | Molly Rocket
+1:36:40 | Factor: an extensible interactive language | Google TechTalks
+2:32:39 | Clojure Concurrency - Rich Hickey | ClojureTV
+52:47 | 2 1 1 Jason Scott Rescuing The Prince of Persia from the sands of time | Adrian Crenshaw
+43:16 | Pure Functional Programming in Excel • Felienne Hermans • GOTO 2016 | GOTO Conferences
+37:07 | Scale By The Bay 2018: Bryan Cantrill, Rust and Other Interesting Things | FunctionalTV
+30:55 | [JSConfUS 2013] Steven Wittens: Making WebGL Dance | JSConf
+32:07 | Larry Hastings - Removing Python's GIL: The Gilectomy - PyCon 2016 | PyCon 2016
+1:10:05 | Are We There Yet - Rich Hickey | Zhang Jian
+54:54 | Breakout Session Presented by Dan Robinson of Heap at PGConf Silicon Valley 2015 | Citus Data
+1:18:03 | Dtrace Review | GoogleTalksArchive
+10:32 | Javascript in 2015 | Glen Maddern
+38:22 | Kim Nilsson - Cracking MtGox | TheBitcoinArmy
+1:05:45 | LibreSSL with Bob Beck | Jason Tubnor
+1:01:27 | ZFS: The Last Word in File Systems Part 1 | Deirdré Straughan
+1:49:07 | I Shot You First: Networking the Gameplay of Halo: Reach | GDC Festival of Gaming
+1:11:17 | Complete Apple WWDC | Steve Jobs talk and answer developers questions | 1997 | TheAppleFanBoy - Apple & Computer Archives
+7:32 | Ted Nelson demonstrates Xanadu Space | photonhunter
+1:14:16 | Exponential Growth Arithmetic, Population and Energy, Dr. Albert A. Bartlett | Hiroob
+35:32 | Cheng Lou - On the Spectrum of Abstraction at react-europe 2016 | ReactEurope
+52:09 | "How to teach programming (and other things)?" by Felienne Hermans | Strange Loop Conference
+1:02:36 | The Pervert's Guide to Computer Programming Languages - SXSW | Vulk Coop
+1:01:46 | The Web That Never Was - Dylan Beattie | NDC Conferences
+40:50 | Ruby Manor 3 - Programming with Nothing by Tom Stuart | Confreaks
+3:26:34 | David Beazley - Lambda Calculus from the Ground Up - PyCon 2019 | PyCon 2019
+1:15:09 | Cliff Click @ VMSS16: Bits of Advice For the VM Writer | softdevteamuk
+46:06 | NSA operation ORCHESTRA: Annual Status Report | HUP
+52:38 | A JVM Does That? | Google TechTalks
+54:55 | Dconf 2014 Day 2 Keynote: The Last Thing D Needs -- Scott Meyers | The D Language Foundation
+13:43 | Symbolics Lisp Machine demo Jan 2013 | Kalman Reti
+2:31:38 | Avie Tevanian: CMU math whiz goes from Mach to NeXT to Apple Software Chief | Oral History Part 1 | Computer History Museum
+40:13 | Zach Tellman - Everything Will Flow | ClojureTV
+51:40 | Constraints Liberate, Liberties Constrain — Runar Bjarnason | Scala World
+56:39 | Alan Kay - Programming and Scaling | Colin McDonnell
+35:41 | clojure.core/typing - Matt Adereth | ClojureTV
+37:15 | Stuart Halloway - Narcissistic Design | Reaktor
+1:19:57 | Simon Peyton Jones: Data Parallel Haskell | nuACM
+38:03 | Replace Your Exploit-Ridden Firmware with Linux - Ronald Minnich, Google | The Linux Foundation
+20:00 | Twenty Minutes of Reasons to Use the RemedyBG Debugger | Molly Rocket
+59:38 | 8 Frames in 16ms: Rollback Networking in Mortal Kombat and Injustice 2 | GDC Festival of Gaming
+47:19 | John Wiegley: Putting Lenses to Work | Bay Area Haskell
+54:10 | Design Patterns vs Anti pattern in APL by Aaron W Hsu at FnConf17 | ConfEngine
+44:24 | 31 Hamming, Learning to Learn: You and Your Research, 6 June 1995 | Hamming on Hamming: Learning to Learn
+53:46 | Dasher: information-efficient text entry | Google TechTalks
+40:27 | "Finding bugs without running or even looking at code" by Jay Parlar | Strange Loop Conference
+46:22 | DEF CON 19 - Moxie Marlinspike - SSL And The Future Of Authenticity | DEFCONConference
+59:04 | On the Expressive Power of Programming Languages by Shriram Krishnamurthi [PWLConf 2019] | PapersWeLove
+23:00 | Golang UK Conf. 2016 - Liz Rice - What is a container, really? Let's write one in Go from scratch | GopherCon UK
+28:39 | Netflix JavaScript Talks - Async JavaScript with Reactive Extensions | Matt Marenghi
+1:03:14 | re:publica 2015 - Aral Balkan: Beyond The Camera Panopticon | re:publica
+2:40 | Emacs Rocks! Episode 17: Magit | emacsrocks
+1:07:46 | Building a Better Web Browser - James Mickens - Harvard CS Colloquium 2015 | Paul Irish
+45:35 | The real story behind Wayland and X | Linux.conf.au 2013 -- Canberra, Australia
+1:04:19 | "We Really Don't Know How to Compute!" - Gerald Sussman (2011) | Strange Loop Conference
+59:58 | SQLite: The Database at the Edge of the Network with Dr. Richard Hipp | Method
+47:02 | Elm Europe 2017 - Evan Czaplicki - The life of a file | Elm Europe
+32:02 | Autonomous Testing and the Future of Software Development - Will Wilson | The Linux Foundation
+1:21:16 | A New Way to look at Networking | GoogleTalksArchive
+48:36 | Matt Might - Winning the War on Error Solving the Halting Problem and Curing Cancer | Curry On!
+32:24 | RustLatam 2019 - Without Boats: Zero-Cost Async IO | Rust Programming Language
+4:01 | Who else benefits from the Dutch cycling infrastructure | BicycleDutch
+6:18 | Animated Voting Methods | Unify The Vote
+1:18:57 | Why Air Quality Matters | David Heinemeier Hansson
+1:22:40 | 29C3 Panel: Jesselyn Radack, Thomas Drake, William Binney on whistleblowing and surveillance | thisdayinwikileaks
+57:50 | ElixirConf 2018 - Keynote - Chris McCord | ElixirConf
+1:24:36 | C++ Exceptions for Smaller Firmware - Khalil Estell - CppCon 2024 | CppCon
+15:12 | Bret Victor - Seeing Spaces | Colin McDonnell
+4:44 | Debt Metaphor | Ward Cunningham
+35:42 | Progressive Performance (Chrome Dev Summit 2016) | Chrome for Developers
+20:45 | dotJS 2019 - James Long - CRDTs for Mortals | dotconferences
+34:52 | Liberating Distributed Consensus - Heidi Howard | Reactive Summit
+1:20:29 | Stanford Seminar - Google's Steve Yegge on GROK | Stanford Online
+1:05:51 | The Functional Programmer's Toolkit - Scott Wlaschin | NDC Conferences
+48:46 | Rust's Journey to Async/Await | InfoQ
+43:39 | CRDTs and the Quest for Distributed Consistency | InfoQ
+3:41 | A quick tour of TeXmacs | TeXmacs Videos
+58:17 | Raft lecture (Raft user study) | Diego Ongaro
+1:01:47 | Four Solutions to a Trivial Problem - Guy Steele Jr. | Google TechTalks
+1:30:45 | The Simple Essence of Automatic Differentiation - Conal Elliott | Microsoft Research
+40:39 | Edwin Brady - Idris 2 - Type-driven Development of Idris | Curry On!
+38:38 | "Tree-sitter - a new parsing system for programming tools" by Max Brunsfeld | Strange Loop Conference
+51:43 | Toybox vs BusyBox - Rob Landley, hobbyist | The Linux Foundation
+57:58 | 34C3 - Dude, you broke the Future! | media.ccc.de
+32:21 | Turning Photons Into Food | Apogee Instruments Inc.
+47:17 | John Hughes - Testing the Hard Stuff and Staying Sane | ClojureTV
+28:21 | Velocity 2012: Richard Cook, "How Complex Systems Fail" | O'Reilly
+43:14 | Anders Hejlsberg and Lars Bak: TypeScript, JavaScript, and Dart | DartlangTV
+1:04:48 | "Performance (Really) Matters" with Emery Berger | Association for Computing Machinery (ACM)
+39:21 | BBS The Documentary: Episode 1 of 8: BAUD (The Beginning) | Jason Scott
+45:33 | "A Political History of X" - Keith Packard (LCA 2020) | linux.conf.au
+50:49 | Domain Modeling Made Functional - Scott Wlaschin - KanDDDinsky 2019 | KanDDDinsky
+11:32 | Depth-first search in APL | Dyalog
+49:09 | Debugging with the Scientific Method - Stuart Halloway | ClojureTV
+29:16 | SYMBOLICS S-PACKAGES 3D GRAPHICS AND ANIMATION DEMO | Red Martian
+2:08:02 | Alto System Project: Dan Ingalls demonstrates Smalltalk | Computer History Museum
+1:00:12 | Pitfall Classic Postmortem With David Crane Panel at GDC 2011 (Atari 2600) | GameSpot
+51:57 | Lone Star Ruby Conference 2010 Real Software Engineering by Glenn Vanderburg | Confreaks
+36:45 | Jordan Walke - React to the Future | ReasonConf
+3:47 | Flying Dream | Gary Garrett
+5:10 | Dual Photography | mm648230
+5:10 | Copyright: How It Went Wrong | CGP Grey
+56:19 | MINIX 3: a Modular, Self-Healing POSIX-compatible Operating System | FOSDEM
+57:05 | Keynote: Begin...End? | David Beazley
+36:18 | "Data Driven UIs, Incrementally" by Yaron Minsky | Strange Loop Conference
+32:30 | Benno Rice: The Tragedy of systemd -- BSDCan 2018 | BSDCan
+57:36 | Construction of the 10000 year clock - Alexander Rose (SETI Talks) | SETI Institute
+24:31 | Introduction to LibrePCB A new, powerful and intuitive EDA tool for everyone | FOSDEM
+41:53 | Gabriella Gonzalez – How to market Haskell to a mainstream programmer | Konfy
+49:36 | Joe Armstrong - Keynote: The Forgotten Ideas in Computer Science - Code BEAM SF 2018 | Code Sync
+1:00:42 | High Altitude Leadership | Chris Warner | Talks at Google | Talks at Google
+3:35 | How our voting system (and IRV) betrays your favourite candidate | The Center for Election Science
+51:11 | Emily Shea - "Perl Out Loud" | The Perl and Raku Conference - Greenville, SC 2026
+1:14:32 | Building Your Own Dynamic Language | Stanford
+46:04 | DEF CON 26 - Christopher Domas - GOD MODE UNLOCKED Hardware Backdoors in redacted x86 | DEFCONConference
+44:43 | Ron Pressler - Pull Push: Please stop polluting our imperative languages with pure concepts-Curry On | Curry On!
+1:12:12 | 2017 ACM PPoPP Keynote: It's Time for a New Old Language | Guy Steele
+24:46 | Building a 6800 CPU on an FPGA with nMigen (part 1) | Robert Baruch
+35:59 | Literate Programming in the Large | Next Day Video
+11:25 | Timothy Snyder Speaks, ep. 14: Politics of Eternity, Politics of Inevitability | Timothy Snyder
+54:47 | Social Physics: How Good Ideas Spread | Sandy Pentland | Talks at Google | Talks at Google
+59:39 | 2012 Burnett Lecture Part 1 Keynote Speaker: Russell A. Barkley, Ph.D. | UNC Learning Center
+2:00:28 | Ubuntu Slaughters Kittens | BSD Now 103 | Jupiter Broadcasting
+39:33 | Bret Victor - Media for Thinking the Unthinkable | Colin McDonnell
+30:33 | Paul Graham at Startup School 08 | startupschool
+25:52 | Halide Talk | Andrew Adams
+1:33:12 | De-fragmenting C++: Making Exceptions and RTTI More Affordable and Usable - Herb Sutter CppCon 2019 | CppCon
+35:53 | RailsConf 2015 - Nothing is Something | Confreaks
+54:35 | "An approach to computing and sustainability inspired from permaculture" by Devine Lu Linvega | Strange Loop Conference
+25:56 | Chase Adam at Startup School 2013 | Y Combinator
+42:20 | Writing a Wayland Compositor in Zig - Isaac Freund | Zig SHOWTIME
+27:42 | Mark DiMarco: User Interface Algorithms [JSConf2014] | JSConf
+1:00:46 | 36C3 - Open Source is Insufficient to Solve Trust Problems in Hardware | media.ccc.de
+1:01:08 | RailsConf 2019 - Opening Keynote by David Heinemeier Hansson | Confreaks
+1:04:36 | J B Rainsberger Integrated Tests Are A Scam HD | Christopher Cabanne
+1:12:10 | Practical Common Lisp | Google TechTalks
+43:40 | DEF CON 29 - Richard Henderson - Old MacDonald Had a Barcode, E I E I CAR | DEFCONConference
+6:46 | NOTCURSES III: THE SAGA CONTINUES (1080P) | Nick Black
+34:10 | Anders Hejlsberg on Modern Compiler Construction | Kasper
+46:06 | Lower Latency Graph Queries in Cypher with Redis GraphRoi Lipman, Redis LabsTim Davis, Texas A&M U | Redis
+36:58 | "A (Not So Gentle) Introduction To Systems Programming In ATS" by Aditya Siram | Strange Loop Conference
+22:43 | Consistent Technical Documents Using Emacs and Org Mode | spudlyo
+1:02:49 | Hacking with Andrew and Brad: tip.golang.org | The Go Programming Language
+40:51 | Geoffrey West on COMPLEXITY | FQxI
+46:41 | Keynote: Embedded Ethics by Patricia Aas | EuroBSDCon
+54:58 | Keynote - JSON Graph: Reactive REST at Netflix | Association for Computing Machinery (ACM)
+1:24:15 | Andres Duany Lecture. Suburban Sprawl. | Andriy Kosetsky
+57:10 | Eben Moglen - Freedom in The Cloud | Punkcast
+12:23 | Xanadu Basics 1a - VISIBLE CONNECTION | TheTedNelson
+43:23 | Edwin Brady - Idris 2: Type-driven development of Idris | Code Mesh LDN 18 | Code Sync
+1:10:11 | Self and Self: Whys and Wherefores | Stanford
+42:50 | DEF CON 18 - Moxie Marlinspike - Changing Threats To Privacy: From TIA to Google | DEFCONConference
+51:21 | "Why do you lock your door?" - RVASec 2012 | Schuyler Towne
+57:39 | CppCon 2016: Chandler Carruth “Garbage In, Garbage Out: Arguing about Undefined Behavior..." | CppCon
+46:18 | Om Next - David Nolen | ClojureTV
+23:20 | Ali Rahimi's talk at NIPS(NIPS 2017 Test-of-time award presentation) | ObservantVids
+27:49 | My old BBC Micro system | mikeselectricstuff
+41:07 | KEYNOTE / Robert Erdmann | PyCon US
+29:51 | Refterm v2 - Resource usage, binary splat, glyph sizing, and more | Molly Rocket
+1:01:50 | 36C3 - BahnMining - Pünktlichkeit ist eine Zier - english translation | media.ccc.de
+36:43 | How technology loses out in companies, countries & continents and what to do about it | bert hubert
+1:02:30 | "Agile Methods The Good, the Hype and the Ugly," Bertrand Meyer | Association for Computing Machinery (ACM)
+3:00:06 | Christophe Pettus - PostgreSQL Proficiency for Python People - PyCon 2016 | PyCon 2016
+42:20 | "Stop Rate Limiting! Capacity Management Done Right" by Jon Moore | Strange Loop Conference
+1:02 | Single particle creates interference after double slit - Wave particle duality at the workshop | heligone
+8:07 | Seymour Papert 1983 | Cynthia Solomon
+9:50 | Alpha Centauri Quotes: Intro and Tech's 0-24 | uvwar
+1:00:17 | Stephan T. Lavavej “Floating-Point ＜charconv＞: Making Your Code 10x Faster With C++17's Final Boss” | CppCon
+11:48 | John Rauser keynote: "Statistics Without the Agonizing Pain" -- Strata + Hadoop 2014 | O'Reilly
+1:49:32 | Jancovici : Will technology save us from Climate Change ? MIT Media Lab - 23/02/2021 | Jean-Marc Jancovici
+52:28 | People & Power - On a wing and a prayer | Al Jazeera English
+29:21 | Hillel Wayne - Beyond Unit Tests: Taking Your Testing to the Next Level - PyCon 2018 | PyCon 2018
+52:31 | Wired Interviews Bill Gates 1996 | Kevin Kelly
+39:43 | Do we need Attention? - Linear RNNs and State Space Models (SSMs) for NLP | Sasha Rush
+1:29:43 | Efficient Bayesian inference with Hamiltonian Monte Carlo -- Michael Betancourt (Part 1) | MLSS Iceland 2014
+1:32:38 | Should Google Go Nuclear? Clean, cheap, nuclear power (no, really) | GoogleTalksArchive
+50:27 | Hamming, "n-Dimensional Space" (April 14, 1995) | securitylectures
+9:58 | Errol Morris interviews mob lawyer Murray Richman - 1/3 | Melchi
+49:20 | Modeling Data Concurrency w/ Asynchronous I/O in Zig - RedisConf 2020 | Redis
+37:11 | CheerpX: a WebAssembly-based x86 virtual machine in the browser, Yuri Iozzelli | WebAssembly NA
+1:01:08 | 1. A strange determinant | Timothy Gowers
+45:32 | BlueHat Seattle 2019 || Guarding Against Physical Attacks: The Xbox One Story | Microsoft Security Response Center (MSRC)
+1:10:16 | Saša Jurić - Parsing from first principles - WebCamp Zagreb 2019 | WebCamp Zagreb
+1:41:27 | Defcon 21 - Decapping Chips The Strike Easy Hard Way | HackersOnBoard
+25:01 | Dan Abramov The wet codebase | eswarnichtsmehrfrei
+2:26:22 | Epic v Apple: Judgment Day - Who Won? Who Lost? ...and Why? (VL538) | Hoeg Law
+14:46 | Robust-first computing: Beyond efficiency | Dave Ackley
+1:05:45 | Donald B. Gillies Lecture: Dr. Michael Stonebraker | Siebel School of Computing and Data Science
+42:44 | Armin Ronacher - A Python for Future Generations | EuroPython Conference
+2:12:42 | Build Your Own Async | David Beazley
+35:25 | Saving Voyager 1! - Bruce Waggoner at !!Con 2024 | !!Con
+53:55 | A Narrative History of BSD, Dr. Kirk McKusick | bsdconferences
+1:02:13 | 35C3 - The Ghost in the Machine | media.ccc.de
+51:06 | NVScene 2015 Session: How to Create Content with Signed Distance Functions (Johann Korndörfer) | NVScene
+48:57 | Email Hates the Living | m
+2:45:38 | 327 - Choices, costs, and challenges in US healthcare: insurance, drug pricing, & potential reforms | Peter Attia MD
+1:04:30 | What is in a Lucene index? Adrien Grand, Software Engineer, Elasticsearch | LuceneSolrRevolution
+35:16 | Bret Victor - Drawing Dynamic Visualizations | Colin McDonnell
+1:21:20 | A New Way to look at Networking | Google TechTalks
+54:58 | The Surprising History of Copyright and What It Means For... | Google TechTalks
+1:02:27 | Procedural Programming: It Never Went Away — Kevlin Henney | Build Stuff | Build Stuff - #1 Software Dev Conf
+40:40 | Is Nuclear Waste Really Waste? | Google TechTalks
+44:19 | ARCHIVE TEAM: A Distributed Preservation of Service Attack | textfilesdotcom
+51:46 | Connections between physics and deep learning | MITCBMM
+39:23 | Maciej Ceglowski - Barely succeed! It's easier! | webdirections
+1:37:12 | [7] Jim Keller, Silicon Wizard 🧙‍♂️ | TechTechPotato
+28:13 | Paul Buchheit at Startup School 08 | startupschool
+1:00:29 | Playing to Lose: AI and "Civilization" (Soren Johnson) | Google TechTalks
+1:20:48 | Alan Kay : July 2007 : A Conversation with CMU Faculty & Students | CMU Robotics Institute
+3:56 | Halt and Catch Fire - Sales Call [ "A16" Scene ] | c102030
+41:12 | Run containers on bare metal already! | Bryan Cantrill
+31:32 | [CVPR'21 WAD] Keynote - Andrej Karpathy, Tesla | WAD at CVPR
+10:09 | Dominic Frisby. A simple guide to land value tax | Dominic Frisby Comedy Videos
+45:31 | Bruce Hauman - Developing ClojureScript With Figwheel | ClojureTV
+52:52 | Google Developers Day US - Theorizing from Data | GoogleDeveloperDay
+37:34 | Linux Kernel Development, Greg Kroah-Hartman - Git Merge 2016 | GitHub
+16:04 | Redoing Make - Haskell from Scratch #1 | jekor
+42:26 | AWS re:Invent 2015 | (NET403) Another Day, Another Billion Packets | Amazon Web Services
+3:47 | Sketchpad, by Dr. Ivan Sutherland with comments by Alan Kay | David Carroll
+1:48:56 | "Energy Revolution? More like a Crawl" - Dr. Vaclav Smil | Trottier Institute for Sustainability in Engineering and Design
+48:12 | Republic, Lost (my favorite version) | lessig
+1:18:57 | Kedi - Full Length Documentary | vlogbrothers
+52:54 | Old Geeks Yell At Cloud (with Andrew Clay Shafer & Bryan Cantrill) | Arrested DevOps
+40:03 | Google I/O 2013 - High Performance Audio | Google for Developers
+1:11:42 | ElixirConf 2023 - José Valim - The foundations of the Elixir type system | ElixirConf
+1:38:37 | - Startups - David H. Hansson, Partner at 37signals -TWiST #E337 | This Week in Startups
+1:30:03 | C++Now 2018: Matt Godbolt “What Else Has My Compiler Done For Me Lately?” | CppNow
+31:46 | Moxie Marlinspike, Next Generation Threats 2014 | Techworld Sverige
+54:31 | Does APL Need a Type System? by Aaron W Hsu at #FnConf18 | ConfEngine
+1:06:45 | Let's #TalkConcurrency Panel Discussion with Sir Tony Hoare, Joe Armstrong, and Carl Hewitt | Erlang Solutions
+3:50 | iPhone Magnifier and Voice over | Kristy Viers
+1:29:58 | Abolish Copyrights and Patents? A Soho Forum Debate | ReasonTV
+1:11:48 | Math Encounters -- Five Balls, Two Hands: The Patterns of Juggling -- Colin Wright (Presentation) | National Museum of Mathematics
+4:22 | SIGBOVIK 2007: Generalized Super Mario Bros. is NP-Complete | suckerpinch
+39:42 | Ricardo Signes - 闇のEメール伝説 | yapcasia
+1:20:22 | Senate hearing on National Security Space Launch Programs with Elon Musk | canadarm2
+1:04:45 | Stanford Seminar - Concatenative Programming: From Ivory to Metal | Stanford Online
+45:05 | Servo Architecture: Safety and Performance | linux conf au 2017 - Hobart, Australia
+38:05 | "This Machine Greens" - Bitcoin Documentary - Online Premiere | Swan Bitcoin
+43:37 | Lambda World 2018 - What FP can learn from Smalltalk by Aditya Siram | Lambda World
+1:54:46 | Lenses, Folds, and Traversals | Edward Kmett
+1:10:10 | CRDTs: The Hard Parts | Martin Kleppmann
+1:09:16 | Defeating Ssl Using Sslstrip (Marlinspike Blackhat) | TheSecurityTube
+28:34 | RailsConf 2016 - Rails to Phoenix by Brian Cardarella | Confreaks
+1:08:01 | DuckDB – The SQLite for Analytics (Mark Raasveldt, CWI) | CMU Database Group
+33:52 | Nordic.js 2014 • Douglas Crockford - The Better Parts | Nordic.js
+28:06 | MountainWest RubyConf 2014 - But Really, You Should Learn Smalltalk | Confreaks
+13:21 | Daniel Suarez: The kill decision shouldn't belong to a robot | TED
+1:17:12 | C++ Seasoning | aghuttun
+1:02:57 | Peter Norvig - The Unreasonable Effectiveness of Data | UBC Computer Science
+1:07:26 | Procedurally Crafting Manhattan for Marvel's Spider-Man | GDC Festival of Gaming
+59:34 | PRACTICE 2018: Joseph White | NYU Game Center
+3:52 | Ted Nelson in Herzog's "Lo and Behold" | TheTedNelson
+1:03:22 | REcon 2013 - The Future of RE : Dynamic Binary Visualization (Christopher Domas) | Sébastien Duquette
+11:46 | James Mickens on JavaScript | tablet reader
+3:03:54 | The Why, What, and How of Pinning in Rust | Jon Gjengset
+1:18:06 | Michael Levin: Anatomical decision-making by cellular collectives | Thomas Ouldridge
+41:09 | ClojureScript for Skeptics - Derek Slager | ClojureTV
+35:15 | Solid Ground // Saša Jurić | EMPEX Conference
+25:37 | CUFP 2013: Julien Verlaguet, Facebook: Analyzing PHP statically | CUFP 2013
+1:02:52 | Gary Vaynerchuk Keynote at RailsConf 2010 | O'Reilly
+1:06:05 | Procedural World Generation of Ubisoft’s Far Cry 5 | Etienne Carrier | Houdini HIVE Utrecht | Houdini
+53:21 | GSMT - Dan Holohan, Author: "The Lost Art of Steam Heating" | The General Society of Mechanics and Tradesmen
+28:02 | The Computer Chronicles - Gary Kildall Special (1995) | The Computer Chronicles
+8:12 | PTVS 2.0 Beta: Mixed-Mode Python/C/C++ Debugging overview | python tools
+52:21 | ASPLOS Keynote: The Golden Age of Compiler Design in an Era of HW/SW Co-design by Dr. Chris Lattner | SiFive
+40:18 | "Compacting the Uncompactable" by Bobby Powers | Strange Loop Conference
+13:48 | The Joy of Programming in Jai - Part 1: Hello World | Nuno Afonso
+1:28:09 | Jacob Appelbaum (Part 2/2) Digital Anti-Repression Workshop - April 26 2012 | NewYorkRawVideos
+16:09 | Apple's Independent Repair Program is a useless PR stunt. | Louis Rossmann
+44:03 | Google Developers Day US - Python Design Patterns | GoogleDeveloperDay
+37:08 | Permaculture Greening the Desert - Geoff Lawton | SDA-Network
+26:45 | Mike Arrington at Startup School 08 | startupschool
+14:32 | Orbital Data Centers Yes or No | Eager Space
+6:55:03 | 50TH ANNIVERSARY OF THE COMPUTER SCIENCE DEPARTMENT AT THE UNIVERSITY OF UTAH | University of Utah
+1:17:43 | Diablo: Original Game Development | jon d
+59:21 | A Crash Course in Modern Hardware by Cliff Click | Devoxx
+56:58 | The KGB, the Computer, and Me. | DragonFartOutLoud
+1:07:58 | Software Art Thou: Glenn Vanderburg - Real Software Engineering | Zendesk
+36:16 | RustConf 2016 - A Modern Editor Built in Rust by Raph Levien | Confreaks
+2:32:25 | OODA Loop & Evolutionary Epistemology of John Boyd by Chuck Spinney | 52 Living Ideas
+59:24 | RacketCon 2013: Dan Liebgold - Racket on the Playstation 3? It's Not What you Think! | Racket
+14:10 | Lotus Improv for NeXT 1990 | Thierry Hubert
+1:02:28 | Computer Science - A Guide for the Perplexed • Joe Armstrong • GOTO 2018 | GOTO Conferences
+47:52 | Parsing JSON Really Quickly: Lessons Learned | InfoQ
+5:38 | Bitcoin Is Protecting Human Rights Around the World | ReasonTV
+46:23 | High Volume, Bandwidth Heavy Infrastructure On The Cheap - Kyle Drake | PDX Node
+26:51 | Tracy Young Speaks at Female Founders Conference 2015 | Y Combinator
+34:42 | Jared Mauch - Getting Fiber To My Town (NLNOG Live! September 2020) | NLNOG
+11:32 | Erlang: The Movie (Fixed Audio) | CH1LLW4VE
+35:45 | RAAIS 2017 - Simon Knowles, Co-Founder and CTO of Graphcore | The Research and Applied AI Summit - RAAIS
+47:33 | What It Really Takes to Convert an Office Building to Apartments | Odd Lots | Bloomberg Podcasts
+1:05:45 | Classic Game Postmortem - Another World | GDC Festival of Gaming
+8:37 | Avi Bryant demos Dabble db | Tavis Rudd
+41:47 | Get Ready to Rock with Sonic Pi - The Live Coding Music Synth for Everyone • Sam Aaron • GOTO 2018 | GOTO Conferences
+14:04 | The rigs we've created for chipsynth MD's emulation. | plgDavid
+18:41 | Emulating the DX7 the HARD way | plgDavid
+9:36 | Dance p 3 Mar09 | Geoff Cumming
+1:57:12 | TWiST #46 with David Heinemeier Hansson | ThisWeekinStartups
+1:01:15 | Richard Hipp - Git: Just Say No | southeastlinuxfest
+2:16 | Andreas Antonopoulos - 51% Bitcoin Attack | Rodolfo Díaz
+1:00:16 | Clasp: Common Lisp using LLVM and C++ for Designing Molecules | Google TechTalks
+59:31 | ClojureScript in the Age of TypeScript — David Nolen | ChariotSolutions
+27:08 | Peter Rizun, Andrew Stone -- 1 GB Block Tests -- Scaling Bitcoin Stanford. | OnChain Scaling
+1:00:34 | High Performance Web Sites and YSlow | Google TechTalks
+25:11 | Black Hat USA 2013 - OPSEC failures of spies | Black Hat
+1:47:35 | Bryan Cantrill on ARC: A Self-Tuning, Low Overhead Replacement Cache [PWL SF] 10/2017 | PapersWeLove
+24:05 | Edsger W. Dijkstra on Dutch TV | Yin Wang
+30:37 | High-performance Tree Wrangling, the APL Way // Aaron Hsu // Dyalog '18 | Dyalog User Meetings
+1:00:52 | Joscha: From Computation to Consciousness (31c3) | Joscha Bach
+33:24 | Brian Warner - Magic Wormhole- Simple Secure File Transfer - PyCon 2016.mp4 | PyCon 2016
+1:13:21 | A Conversation with Peter Thiel and Niall Ferguson - Institute of Politics | Harvard University
+1:01:04 | Introduction to Julia - Part 1 | SciPy 2014 | David Sanders | Enthought
+14:52 | Modern Times Streetwise - part 1/4 - 1996 BBC Documentary how become a London cabbie. | TaxiWarrior
+38:19 | Origins of Go Concurrency style by Rob Pike | jasonofthel33t
+43:22 | Lichess founder Thibault Duplessis lectures on Lichess (2017) | Lichess
+40:56 | "Liberating the Smalltalk lurking in C and Unix" by Stephen Kell | Strange Loop Conference
+27:21 | Daniel Henry Holmes Ingalls Jr.: The Live Web. Drag 'n drop in the cloud | JSConf
+47:41 | "Programming Should Eat Itself" by Nada Amin | Strange Loop Conference
+1:10:01 | 35C3 - The year in post-quantum crypto | media.ccc.de
+1:31:28 | Stanford Seminar: Beyond Floating Point: Next Generation Computer Arithmetic | Stanford Online
+1:22:21 | Introducing a Memory-Safe Successor Language in Large C++ Code Bases - John McCall - CppNow 2023 | CppNow
+29:01 | Netanel Rubin: The Perl Jam: Exploiting a 20 Year-old Vulnerability | media.ccc.de
+1:03:34 | Simon Peyton Jones - Linear Haskell: practical linearity in a higher-order polymorphic language | Curry On!
+29:51 | Keynote: What is a Component (and Why)? - Luke Wagner, Distinguished Engineer, Fastly | The Linux Foundation
+6:23 | Seymour Papert | Seth Morabito
+46:24 | Andreessen's Corollary: Ethical Dilemmas in Software Engineering - Bryan Cantrill | Craft 2019 | CraftHub Events
+10:17 | Razor1911 | Dubmood
+1:05:24 | Susan Crawford on Captive Audience: The Telecom Industry & Monopoly Power in the New Gilded Age | Berkman Klein Center for Internet & Society
+54:20 | Bret Victor - Inventing on Principle | Colin McDonnell
+32:25 | "Building a Toolkit for Design" by Matthew Griffith | elm-conf
+1:19:39 | Let's port Diablo to SerenityOS! | Andreas Kling
+42:24 | "Swift as C++ Successor in FoundationDB" by Konrad Malawski (Strange Loop 2023) | Strange Loop Conference
+57:43 | Classic Game Postmortem: Alone in the Dark | GDC Festival of Gaming
+46:17 | miniKanren - Dan Friedman and William Byrd | ClojureTV
+2:25:57 | Sam Aaron live coding a DJ set with Sonic Pi | Sam Aaron
+11:10 | Why Japan's Conviction Rate is 99% (Actually Explained) | That Japanese Man Yuta
+44:38 | Joe Armstrong & Jeremy Ruston - Intertwingling the Tiddlywiki with Erlang | Code Mesh LDN 18 | Code Sync
+56:58 | The KGB, The Computer and Me - The Cuckoo’s Egg Story | Australian Phoenix CyberOps
+26:34 | Shared memory parallelism in Julia | Kiran Pamnany | Cambridge Julia Meetup (May 2018) | The Julia Programming Language
+1:03:49 | Turning the Sun Into a Giant Telescope with Dr. Slava Turyshev | Fraser Cain
+48:30 | What's a Memory Allocator Anyway? - Benjamin Feng | Zig SHOWTIME
+9:53 | How government programs drive up college tuitions | Peter Schiff
+1:21:39 | Making R run Fast - Jan Vitek | John O'Neill
+1:32:33 | C++ and Beyond 2012: Herb Sutter - atomic Weapons 2 of 2 | alexsmail
+1:03:41 | Ryan Dahl - History of Node.js | phxtagsoup
+55:28 | Erlang Factory SF 2016 Keynote Phoenix and Elm – Making the Web Functional | Erlang Solutions
+1:19:06 | Netdev 0x16 - Keynote: It's Time to Replace TCP in the Datacenter | netdevconf
+31:12 | The Unix Chainsaw - Gary Bernhardt | timmonta
+1:20:11 | 17. Succinct Structures I | MIT OpenCourseWare
+57:37 | BSidesLV 2013 3 2 7 Sixteen Colors Archiving the Evolution of ANSI and ASCII Art Doug Moore Bren | Adrian Crenshaw
+40:45 | Jake Vanderplas - Statistics for Hackers - PyCon 2016.mp4 | PyCon 2016
+14:46 | Computers for Cynics 0 - The Myth of Technology | TheTedNelson
+54:44 | Differential Synchronization | Google TechTalks
+30:16 | Dan Deacon - Bromst - In The Studio | Pitchfork
+21:28 | DEF CON 26 - Christopher Domas - The Ring 0 Facade Awakening the Processors Inner Demons | DEFCONConference
+30:06 | "Tackling Concurrency Bugs with TLA+" by Hillel Wayne | Strange Loop Conference
+1:05:51 | LibreSSL: The first 30 days, and what the Future Holds | Andrea Ross
+47:52 | “What is Success?” by Evan Czaplicki | Elm Europe
+58:50 | David Heinemeier Hansson-Unlearn Your MBA (Entire talk) | Entrepreneurship.org
+58:30 | What if Current Foundations of Mathematics are Inconsistent? | Vladimir Voevodsky | Institute for Advanced Study
+11:33 | Light Waves Visualized using Photon Sieves. | Huygens Optics
+55:15 | Y Combinator's Paul Graham sits down with Jason at LAUNCH Festival 2014 | This Week in Startups
+24:28 | Ichthyology: Phishing as a Science | Black Hat
+24:09 | A walk through of installing Synapse+Riot+Jitsi from scratch on Debian | Matrixdotorg
+1:36:54 | Category Theory by Tom LaGatta | AI Council
+50:31 | How Modern SQL Databases Come up with Algorithms that You Would Have Never Dreamed Of by Lukas Eder | Devoxx
+1:17:07 | Alexis King - “Effects for Less” @ ZuriHac 2020 | Zürich Friends of Haskell
+1:44:18 | Browser hacking: Let's make "Cookie Clicker" playable in Ladybird! | Andreas Kling
+1:59:29 | Tutorial: New and Updated - Everything You Always Wanted to Know About Optical Networking | NANOG
+54:51 | Keynote - Karen Sandler | Linux.conf.au 2012 -- Ballarat, Australia
+1:17:16 | Matter to Mind:Bioelectricity, Body Intelligence, Future of Regenerative Medicine- Dr. Michael Levin | Harvard Extension Student Psychological Club
+25:52 | Secret Life Of Machines 104 The Washing Machine | Retrotv
+1:00:01 | OCaml Workshop 2020 - State of the OCaml Platform 2020 | OCamlWorkshops
+32:08 | Tuesday @ 1130 ISA Shootout – a Comparison of RISC V, ARM, and x86 Chris Celio, UC Berkeley V2 | RISC-V International
+21:01 | Self: The Movie; | Jecel Assumpção Jr
+54:14 | Rick Reed - WhatsApp: Half a billion unsuspecting FreeBSD users | iX
+1:27 | Mars DOS demo by Tim Clarke (1993) | Sean Barrett
+58:06 | 37C3 - Operation Triangulation: What You Get When Attack iPhones of Researchers | media.ccc.de
+2:35:32 | 3dfx Oral History Panel with Ross Smith, Scott Sellers, Gary Tarolli, and Gordon Campbell | Computer History Museum
+1:12:30 | "Understanding Burnout," Prof. Christina Maslach (U.C. Berkeley) | Thriving In Science
+28:14 | Mikey Dickerson Velocity NY 2014 Keynote: "One Year After healthcare.gov..." | O'Reilly
+45:14 | DEF CON 19 - Artem Dinaburg - Bit-squatting: DNS Hijacking Without Exploitation | DEFCONConference
+1:11:00 | The Scariest Episode Yet - Still Untitled: The Adam Savage Project - 10/30/18 | Adam Savage’s Tested
+44:01 | BBS The.Documentary Part 4 - Fidonet | bbsers
+7:00 | David Deutsch on Optimism | Royal Society of Arts
+52:40 | Keynote. Professor Steven G. Johnson | JuliaCon 2019 | The Julia Programming Language
+47:57 | Here I Stand, at Age 80 | TheTedNelson
+1:05:28 | HC2023-K2: Hardware for Deep Learning | hotchipsvideos
+36:21 | Pragmatic Unicode, or, How do I stop the pain? | Next Day Video
+31:18 | Gopherfest 2017 | Upspin with Rob Pike | The Go Programming Language
+1:00:34 | Chuck Moore's Fireside Chat 2011 | GreenArraysInc
+35:07 | The Default Mode Network & End of Suffering - Gary Weber | Non-Dual Couch
+56:58 | Philip Wadler - Propositions as Types (Lambda Days 2016) | Erlang Solutions
+1:58:46 | Dynamic Languages Wizards Series - Panel on Language Design | Eduardo Cavazos
+12:15 | Inner Game of Tennis | TheCoach
+18:58 | The Great Stranding: How Inaccurate Mainstream LCOE Estimates are Creating a Trillion-Dollar Bubble | RethinkX
+1:01:45 | Four Languages from Forty Years Ago - Scott Wlaschin | NDC Conferences
+1:10:03 | Stanford Seminar - Generalized Reversible Computing and the Unconventional Computing Landscape | Stanford Online
+1:29:42 | Chris Sacca of Lowercase Capital Pt. 2- TWiST #295 | This Week in Startups
+3:07:26 | Oral History of Donald Knuth Part 1 | Computer History Museum
+1:03:45 | How We Diagnosed and Fixed the 2023 Voyager 1 Anomaly from 15 Billion Miles Away | Flight Software Workshop
+1:06:21 | David Deutsch on Physics Without Probability | Simon Benjamin
+41:47 | Glenn Vanderburg of LivingSocial on why software development is an engineering discipline | O'Reilly
+56:03 | A Tour of Prolog | The Power of Prolog
+27:29 | Software Engineering's Greatest Hits | Greg Wilson
+52:04 | Lecture by Douglas Hofstadter: Albert Einstein on Light; Light on Albert Einstein | Uppsala universitet
+1:03:42 | re:publica 2012 - Eben Moglen - Freedom of Thought Requires Free Media | re:publica
+37:34 | Zach Oakes - Making Games at Runtime with Clojure | ClojureTV
+1:05:59 | Data Oriented GUI in Rust by Raph Levien - Bay Area Rust Meetup | Rust Programming Language
+49:48 | 2023 LLVM Dev Mtg - Mojo 🔥: A system programming language for heterogenous computing | LLVM
+32:35 | Scale By The Bay 2019: Bryan Cantrill, Was He Wright All Along? Software After Moore's Law | FunctionalTV
+1:44:56 | illumos day 2014: The Dream is Alive! Running Linux containers on an illumos kernel | illumos
+1:04:33 | CppCon 2014: Jeff Preshing "How Ubisoft Develops Games for Multicore - Before and After C++11" | CppCon
+28:12 | Shawn Douglas - Nanoscale Instruments for Visualizing Small Proteins & Bret Victor - Dynamicland | Foresight Institute
+36:14 | Barliman: trying the halting problem backwards, blindfolded - William Byrd, Greg Rosenblatt | ClojureTV
+7:42 | Extremely Large Numbers 1 - Introduction | Giroux Studios
+1:09:24 | Effective ML | Jane Street
+43:33 | Andy Bell – Be the browser’s mentor, not its micromanager | Hey! Presents
+53:53 | Hackfest 2015: Theo de Raadt presented "Pledge: A new security technology in openbsd" | Hackfest Communication
+8:26 | Part 1 - Training Video for Bell Labs' Holmdel Computing Center - AT&T Archives | AT&T Tech Channel
+15:03 | Living Computation: Robust-first programming in ULAM | Dave Ackley
+31:09 | Bringing the Unix Philosophy to Big Data by Bryan Cantrill: FutureStack13 | New Relic
+1:01:40 | Joscha: Computational Meta-Psychology | media.ccc.de
+1:13:42 | Riot On Documentary (2002) | Caroline bruins
+1:34:57 | Oculus Connect Keynote: John Carmack | Meta VR
+1:42:53 | Edward Kmett - Type Classes vs. the World | Boston Haskell
+32:17 | Nathaniel J. Smith - Trio: Async concurrency for mere mortals - PyCon 2018 | PyCon 2018
+55:20 | Makepad: Designing modern UIs with Rust - Rik Arends - RustNL 2023 | RustNL
+1:00:34 | Pitfall: A Classic Game Postmortem | GDC Festival of Gaming
+5:51 | Susan Kare explains Macintosh UI ergonomics on the Computer Chronicles (1984) | erg0steur
+9:11 | Disruptive Innovation - Clayton Christensen (Part 2) | modplanman
+16:37 | Second Reality by Future Crew (pc demo) | Michael Huth (Elianda)
+55:59 | DEF CON 18 - Jason Scott - You're Stealing It Wrong! 30 Years of Inter-Pirate Battles | DEFCONConference
+24:19 | Here's Why Your Static Website Needs HTTPS | Troy Hunt
+32:32 | Hacker Interviews: Larry Wall | The BXI
+1:09:38 | "How to Think about Parallel Programming: Not!" - Guy L. Steele Jr. (Strange Loop 2010) | Strange Loop Conference
+54:20 | Bret Victor Inventing on Principle | Luna Programming Language Tutorials
+1:21:55 | Irving Kirsch: The Emperor's New Drugs | Mizzou Visual Productions
+1:10:32 | Rethinking CS Education | Alan Kay, CrossRoads 2015 | Infosys Foundation USA
+21:57 | Toxic Propellant Hazards In Rocketry 1966 NASA | markdcatlin
+2:05 | Alan Kay Demos GRaIL | Vincent Gable
+39:03 | RustConf 2020 - Closing Keynote by Siân Griffin | Rust Programming Language
+33:06 | REBL - Stuart Halloway | ClojureTV
+1:30:32 | MIX08 Microsoft Office 2007: The Story of the Ribbon | zoobean
+1:07:09 | Dennis Gustafsson – Parallelizing the physics solver – BSC 2025 | Better Software Conference
+2:41:18 | Seminar with Alan Kay on Object Oriented Programming (VPRI 0246) | Yoshiki Ohshima (大島芳樹)
+51:13 | Qubes OS: The Operating System That Can Protect You Even If You Get Hacked | Micah Lee
+1:06:31 | Genetics and Intelligence | Google TechTalks
+3:25 | Get Perpendicular | teraera08
+33:13 | "Pixie - A Lightweight Lisp with 'Magical' Powers" by Timothy Baldridge | Strange Loop Conference
+1:00:16 | CppCon 2018:H. Wright “Large-Scale Changes at Google: Lessons Learned From 5 Yrs of Mass Migrations” | CppCon
+1:23:56 | Stanford Seminar - Unethical Algorithms of Massive Scale | Stanford Online
+1:00:40 | Dmitry Vyukov — Go scheduler: Implementing language with lightweight concurrency | Hydra
+42:45 | RustConf 2017 - Closing Keynote: Safe Systems Software and the Future of Computing by Joe Duffy | Confreaks
+36:27 | ChatOps at GitHub - Jesse Newland | Rubyfuza
+1:29:49 | Going Native 2012 Keynote Stroustrup | savage309
+9:35 | Hetzner shows Special AM5 Board with 90° Rotated Socket | der8auer EN
+1:05:18 | Recent Developments in Deep Learning | Google TechTalks
+52:59 | David Kriesel: Lies, damned lies and scans | Free and Open Source Software Conference (FrOSCon) e.V.
+3:55:45 | Oral History of Chuck Peddle | Computer History Museum
+10:12 | Area 5150 by CRTC & Hornet (Party Version) / IBM PC+CGA Demo, Hardware Capture | x86VileR
+49:06 | Perl 6 for Mere Mortals | Curtis “Ovid” Poe
+1:22:13 | HandmadeCon 2016 - History of Software Texture Mapping in Games | Molly Rocket
+4:54 | Lisp Editing in the 80s - Interlisp SEdit | thoughtupquick
+11:41 | Using Emacs - 1 - setting up the package manager | Mike Zamansky
+1:28:59 | Psp collections: views and more by Paul Phillips | AI Council
+47:25 | Introducing SILE: A New Typesetting System | lathosjp
+2:28 | iMUSE Demonstration 2 - Seamless Transitions | Peter Silk (KestrelPi)
+31:38 | Cory Benfield - Building Protocol Libraries The Right Way - PyCon 2016 | PyCon 2016
+18:10 | What prevents the poor from reaching the middle class? | VISION TALKS | American Enterprise Institute
+44:11 | 27c3: Console Hacking 2010 (en) | Christiaan008
+31:14 | "Make the Back-End Team Jealous: Elm in Production" by Richard Feldman | Strange Loop Conference
+27:21 | dotScale 2014 - Robert Kennedy - Life in the Trenches of healthcare.gov | dotconferences
+39:15 | The Maximal Graph - Wilker Silva | ClojureTV
+1:32:48 | General Magic (1080p) FULL DOCUMENTARY - History, Technology, Business | Gravitas Documentaries
+39:26 | "Cursorless: A spoken language for editing code" by Pokey Rule (Strange Loop 2023) | Strange Loop Conference
+43:04 | Corporate Open Source Anti-patterns | Bryan Cantrill
+45:31 | The Do's and Don'ts of Error Handling • Joe Armstrong • GOTO 2018 | GOTO Conferences
+1:43:46 | Handmade Hero Day 021 - Loading Game Code Dynamically | Molly Rocket
+1:06:08 | Scaling the Linear Sync Engine | Linear
+2:01 | The Drive Home - ShaderToy | The Art of Code
+52:41 | Seattle Conference on Scalability: YouTube Scalability | Google TechTalks
+1:16:56 | International Colloquia #26: Fusion Reactor First Wall Cooling | MIT MechE Lectures & Colloquia
+1:18:42 | Web Development in Emacs, Common Lisp and Clojurescript - Emacs SG | Engineers.SG
+39:46 | JuliaRobotics: Making robots walk with Julia | Robin Deits | The Julia Programming Language
+52:59 | Introducing Nx - José Valim | Lambda Days 2021 | Code Sync
+49:43 | ZFS Native Encryption by Tom Caputi | OpenZFS
+1:01:09 | Plenary: Performance Matters - Emery Berger - CppCon 2020 | CppCon
+17:34 | Leap Technology | aamoviebb
+46:58 | A new look at active vs passive (Michael Green) | Bridge Alternatives
+59:31 | CppCon 2014: Zaika Antoun "Microsoft w/ C++ to Deliver Office Across Different Platforms, Part I" | CppCon
+2:59:08 | Vibe coding complex changes in Rust | Jon Gjengset
+58:08 | Parallelism, Concurrency, and Asynchrony in Perl 6 / Jonathan Worthington | yapcasia
+1:10:00 | The Mental Game of Python - Raymond Hettinger [synced version] | Tech Ma
+55:44 | 27c3 - Desktop on the Linux... (and BSD, of course) - Wolfgang Draxinger (+ Lennart Poettering) | SirPumpkin
+55:29 | Marco Baringer's SLIME Tutorial Video | 손주일 (Cecil)
+22:51 | GopherCon 2015: Go GC: Solving the Latency Problem - Rick Hudson | Gopher Academy
+8:03 | Sergey Kuryokhin: Lenin was a mushroom / С.Курехин: Ленин был грибом, part 1 | xox
+1:03:32 | John Schulman - Reinforcement Learning from Human Feedback: Progress and Challenges | UC Berkeley EECS
+9:24 | Illustrating Crafting Interpreters | Bob Nystrom
+31:26 | Joel Spolsky at Startup School 2012 | Y Combinator
+55:44 | AWS re:Invent 2018: How AWS Minimizes the Blast Radius of Failures (ARC338) | Amazon Web Services
+29:08 | Office Hours at Startup School 2013 with Paul Graham and Sam Altman | Y Combinator
+30:38 | Anthony Scopatz - xonsh - PyCon 2016 | PyCon 2016
+54:15 | Google I/O 2011: Java Puzzlers - Scraping the Bottom of the Barrel | Google for Developers
+35:31 | June 2021 FreeBSD Developer Summit: Raid-Z Expansion | FreeBSD
+24:44 | Zero to $10 Million with React Native + Next.js - Fernando Rojo - (Next.js Conf 2021) | Vercel
+1:44:36 | Oral History of Dave Cutler Part 1 | Computer History Museum
+1:01:33 | A Possible Future of Software Development | Google TechTalks
+19:59 | EEVblog 1547 (Part 1) - Contacting the Voyager 2 Space Probe | EEVblog
+41:08 | "Transactions: myths, surprises and opportunities" by Martin Kleppmann | Strange Loop Conference
+3:01 | The Secret Life of components. A series of eight guides for designers and makers by Tim Hunkin | tim hunkin
+39:41 | Elon Musk Mahalo Mentor Interview | mahalodotcom
+1:18:07 | Dtrace Review | Google TechTalks
+10:08 | Naive empiricism, terrorism & Ebola. | N N Taleb's Probability Questions
+1:15 | Armadillo Aerospace - Mod free flight, engine restart, 4 views | Clark Lindsey
+48:32 | Ryan Dahl: Node JS | JSConf
+47:51 | AWS re:Invent 2014: AWS Innovation at Scale with James Hamilton (SPOT301) | Amazon Web Services
+25:59 | Peter Norvig at Startup School 08 | startupschool
+23:51 | Web 2.0 Expo NY: Clay Shirky (shirky.com) It's Not Information Overload. It's Filter Failure. | O'Reilly
+37:43 | The economics of open source by C J Silverio | JSConf EU 2019 | JSConf
+19:44 | Mountain West Ruby 2012 Capability vs. Suitability by Gary Bernhardt | Confreaks
+7:10 | SICP: o fim de uma era | Computação Raiz
+11:29 | Automation Dependency - Part One, by Capt. VanderBurgh (restored) | flightcrewguide.com
+46:36 | Sophie Wilson - The Future of Microprocessors | Erlang Solutions
+7:26 | Teletype Model 19 - Part 1: A Teletype Arrives for Restoration | CuriousMarc
+54:13:03 | Larynx Demo | synesthesiam
+1:10:58 | Trends in Deep Learning Hardware: Bill Dally (NVIDIA) | Paul G. Allen School
+52:23 | Nicholas Zakas: Scalable JavaScript Application Architecture | YUI Library
+4:11 | Growing Reddit - Web Development | Udacity
+1:05:28 | The Myth of the Robber Barons with Burt Folsom | Foundation for Economic Education
+6:46 | Dabble DB demo | krueggen
+56:52 | Florian Grunow, Niklaus Schiess: Lifting the Fog on Red Star OS | media.ccc.de
+4:13 | No Body Steering Bike of the California Superbike School | superbikeschool
+19:54 | BeOS DEMO VIDEO | koyhoge
+1:12:47 | The benefits of deploying IPv6 only | NANOG
+20:38 | Alan Kay: A powerful idea about teaching ideas | TED
+20:16 | How To Contact The Voyager 2 Probe (PART 1) | EEVdiscover
+7:33 | What is a genocide? | Anders Puck Nielsen
+8:59 | Zarch (1987) Gameplay for BBC Acorn Archimedes High Quality | Phoenix Risen
+24:03 | Keynote: Flutter (Dart Developer Summit 2016) | Google for Developers
+42:39 | Bloat: How and Why UNIX Grew Up (and Out) - Rusty Russell,Matt Evans | Linux.conf.au 2012 -- Ballarat, Australia
+36:10 | CppCon 2019: Emery Berger “Mesh: Automatically Compacting Your C++ Application's Memory” | CppCon
+6:23 | How We Should Vote (Range Voting) | Undefined Behavior
+25:55 | React.js Conf 2015 - Beyond the DOM: How Netflix plans to enhance your television experience | Meta Developers
+1:14:51 | Lisp at the Frontier of Computation, by Robert Smith at Rigetti Computing | Arthur Gleckler
+22:50 | Rich Harris: Futuristic Web Development | Svelte Society
+55:06 | Modern SQL: A lot has changed since SQL-92 by Markus Winand | Devoxx
+5:11 | Imba is Underrated: Building a counter in 49 seconds | We Deserve Less
+1:13:30 | Professor Jeff Dahn | WIN Seminar Series | Waterloo Institute for Nanotechnology
+25:54 | SpaceX Seattle 2015 | Cliff O
+38:26 | "Code is the Easy Part" by Evan Czaplicki | elm-conf
+1:45:26 | Ropecon 2019: Essi Santala, Sampo Juustila: Odysseus – Where Code Meets Light and Sound | Ropecon
+1:30:53 | C++Now 2018: You Can Do Better than std::unordered_map: New Improvements to Hash Table Performance | CppNow
+56:52 | CppCon 2014: Zaika Antoun "Microsoft w/ C++ to Deliver Office Across Different Platforms, Part II" | CppCon
+2:55:13 | Oral History of Gary Davidian, part 2 of 2 | Computer History Museum
+26:33 | dotJS 2012 - Fat - What Is Open Source & Why Do I Feel So Guilty? | dotconferences
+43:23 | AI Ethics, Impossibility Theorems and Tradeoffs - Chris Stucchio | Crunch 2018 | CraftHub Events
+42:30 | Final Warning Limits to Growth | biopilz
+1:26:58 | Micro Men - 10th Anniversary - With Chris Curry, Steve Furber and Hermann Hauser | The Centre for Computing History
+18:03 | Assholes are Ruining Your Project. Donnie Berkholz (RedMonk). | Tom Raftery
+12:56 | SymbOS MP3MSX Demostration | karloch
+53:12 | Yehuda Katz - Why Rails is Hard (Railsberry 2012) | applicake
+45:11 | Kilim: Fast, lightweight, cheap message passing in Java. | Google TechTalks
+44:29 | Behind the scenes of iOS and Mac Security | Black Hat
+46:06 | NSA operation ORCHESTRA Annual Status Report - FOSDEM 2014 | cnxlinux
+24:28 | Sebastian Markbage: Minimal API Surface Area | JSConf EU 2014 | JSConf
+2:02:53 | Oxide and Friends 7/3/2023 -- Shipping the first Oxide rack: Your questions answered! | Oxide Computer Company
+46:04 | "Eve" by Chris Granger | Strange Loop Conference
+2:15 | It's Quieter in the Twilight | Trailer | SF48 | Boston SciFi
+15:28 | The Braitenberg Vehicles | Brian Douglas
+44:19 | Unconditional Code • Michael Feathers • GOTO 2018 | GOTO Conferences
+49:16 | XFS: Recent and Future Adventures in Filesystem Scalability - Dave Chinner | Linux.conf.au 2012 -- Ballarat, Australia
+27:26 | Developing the best free photo editor - Ivan KUCKIR - Web2day 2019 | Web2day
+54:01 | Abseil's Open Source Hashtables: 2 Years In - Matt Kulukundis - CppCon 2019 | CppCon
+0:23 | CygnusEd Professional in Action on an Amiga 2000 | Casey Muratori
+59:51 | 01 The History of Standard ML: Ideas, Principles, Culture | ICFP Video
+7:37 | Minuteman III attacks Kwajalein | Eureka
+20:01 | PDE: A different take on editing code | TJ DeVries
+53:11 | EFI and Linux: the future is here, and it's awful - Matthew Garrett | Linux.conf.au 2012 -- Ballarat, Australia
+38:36 | "A Little Taste of Dependent Types" by David Christiansen | Strange Loop Conference
+18:24 | Copyright is Brain Damage | Nina Paley | TEDxMaastricht | TEDx Talks
+53:56 | Three Beautiful Quicksorts | Google TechTalks
+15:39 | ShaderToy LiveCoding - The Drive Home - 1. Basic Setup | The Art of Code
+1:00:31 | BetrFS: A Right-Optimized Write-Optimized File System | Microsoft Research
+5:04 | Liquid Democracy In Simple Terms | pxi
+42:31 | "Datafun: a functional query language" by Michael Arntzenius | Strange Loop Conference
+49:48 | 30c3 - Trevor Paglen - Six Landscapes - 131228 2300 | KraftZeitung
+16:04 | Jonathan Diegelman - Modeling Spacecraft Separation Dynamics in Julia | The Julia Programming Language
+35:25 | Pete Hunt - The Secrets of React's Virtual DOM (FutureJS 2014) | Codegram
+13:01 | Pinging The Voyager 2 Probe (PART 2) | EEVdiscover
+43:03 | 36C3 - The ecosystem is moving | media.ccc.de
+59:51 | Elm Europe 2017 - Richard Feldman - Scaling Elm Apps | Elm Europe
+26:52 | The Computer Chronicles - Hypercard (1987) | The Computer Chronicles
+39:40 | "Type-Driven Program Synthesis" by Nadia Polikarpova | Strange Loop Conference
+9:27 | What is a Geometry Kernel? C3D vs ACIS vs Parasolid | nickkallen1
+1:02:44 | Chris Seaton @ VMSS16: JRuby+Truffle: Why it’s Important to Optimise the Tricky Parts | softdevteamuk
+45:35 | [Linux.conf.au 2013] - The real story behind Wayland and X | HackersOnBoard
+38:50 | Container Hacks and Fun Images | Jessie Frazelle
+40:57 | "Hedy: A Gradual programming language" by Felienne Hermans (Strange Loop 2022) | Strange Loop Conference
+27:20 | Dr. Matthew Phillips - 'Metabolic Strategies as Therapies in Cancer and Neurodegeneration' | Low Carb Down Under
+15:52 | Geo Carncross: How to program computers (kos) | Justin Cormack
+48:11 | ElixirConf 2021 - Isaac Yonemoto - Zig (heart) Elixir | ElixirConf
+1:22:58 | OpenAI's GPT-4 Discussion with Red Teamer Nathan Labenz and Erik Torenberg | Cognitive Revolution "How AI Changes Everything"
+57:39 | The Stellar Consensus Protocol | David Mazières | Talks at Google | Talks at Google
+49:26 | Douglas Crockford: The JSON Saga | YUI Library
+2:45 | Using JSLint For Evil | ryantravistate
+20:21 | Humans can't read URLs. How can we fix it? - HTTP 203 | Chrome for Developers
+41:19 | Stuart Sierra - Components Just Enough Structure | ClojureTV
+44:05 | FreeBSD optimizations used by Netflix serving at 800Gb/s - Drew Gallatin - EuroBSDcon 2022 | EuroBSDCon
+40:19 | Physics in Clojure - Colin Smith | ClojureTV
+55:44 | The Origins of APL - 1974 | Catherine Lathwell
+1:04:47 | Don't Make Me Click | Google TechTalks
+23:23 | Building Prototypes Dan Gelbart part 18 of 18 Design | Dan Gelbart
+1:12:14 | Beyond functional programming: a taste of Verse. Simon Peyton Jones & Tim Sweeney | Lambda Days 2023 | Code Sync
+29:25 | Rust NYC: Jon Gjengset - Demystifying unsafe code | Rust Programming Language
+59:13 | AWS re:Invent 2018: [REPEAT 1] A Serverless Journey: AWS Lambda Under the Hood (SRV409-R1) | Amazon Web Services
+30:40 | What's Bad About Julia | Jeff Bezanson | JuliaCon 2019 | The Julia Programming Language
+23:37 | Rotating Detonation Engine (RDE) -- Dynamics and Bifurcations | Nathan Kutz
+4:17 | AI Learns Noise Filtering For Photorealistic Videos | Two Minute Papers #215 | Two Minute Papers
+43:00 | Tree-sitter: a new parsing system for programming tools - GitHub Universe 2017 | GitHub
+1:10:23 | "Systems that run forever self-heal and scale" by Joe Armstrong (2013) | Strange Loop Conference
+44:38 | 2017 LLVM Developers’ Meeting: “Implementing Swift Generics ” | LLVM
+45:03 | Keynote: The Last Hope for Scala's Infinity War - John A. De Goes | Scalapeño
+14:06 | The Lighthill Debate (1973) - part 1 of 6 | bilkable
+1:07:22 | HandmadeCon 2015 - Pat Wyatt | Molly Rocket
+49:39 | NeWS: A Networked and Extensible Window System, lecture by James Gosling | Computer History Museum
+54:35 | BlueHat IL 2023 - David Weston - Default Security | Microsoft Israel R&D Center
+4:01 | Onslaught - Bad Apple 64 - C64 Demo | RetroDemoScene
+29:12 | DEF CON 26 CRYPTO AND PRIVACY VILLAGE - Scott Arciszewski - No Way JOSE! Designing Cryptography | DEFCONConference
+40:00 | "Agility & Robustness: Clojure spec" by Stuart Halloway | Strange Loop Conference
+1:16:07 | React Helsinki February 2020 | Fraktio
+45:14 | DEFCON 19: Bit-squatting: DNS Hijacking Without Exploitation (w speaker) | Christiaan008
+48:45 | Matrix 2.0 — How we're making Matrix go voom! | Matrixdotorg
+8:35 | Table Saw Safety: My Accident and How to Avoid Your Own | MrFixItDIY
+1:00:21 | CppCon 2019: Matt Godbolt “Compiler Explorer: Behind The Scenes” | CppCon
+4:58:53 | BBS the Documentary [Full HD] | L33T GUY
+50:34 | A Conversation with Stewart Brand (Devcon4) | Ethereum Foundation
+6:06 | Strong Towns: Property Tax vs. Land Value "Tax" (LVT) | John Snow
+42:38 | 2021: Year of the Linux Gaming Desktop - Andrew Kelley | Zig SHOWTIME
+45:27 | Milton Friedman Speaks: The Economics of Medical Care (B1234) - Full Video | Free To Choose Network
+43:31 | Analyzing Programs with Z3 | Compose Conference

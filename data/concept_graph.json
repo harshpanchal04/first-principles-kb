@@ -1,0 +1,94 @@
+{"pillars": [
+{"id": "01", "slug": "failure-margins-operator-resilience", "title": "Why complex systems stay up: margins, drift and operator resilience", "summary": "Reason about why accidents are rare, how pressure erodes safety margins, and why resilience comes from people adapting the system as found rather than from design-time reliability.", "talks": [
+{"talk_id": "2d3534379e", "role": "core", "why": "Separates the system as imagined from the system as found and argues that operators, not designs, keep systems up."},
+{"talk_id": "973696ba3c", "role": "core", "why": "Shows economic pressure pushing the operating point toward the accident boundary and margins eroding when crossed without harm."},
+{"talk_id": "24d403c263", "role": "core", "why": "Real outages of a volunteer service came from hidden state, edge-cache propagation and unmonitored resources draining silently."},
+{"talk_id": "fc4a6d2d10", "role": "supporting", "why": "Argues failure cannot be eliminated and that silent wrong values are worse than noisy crashes."},
+{"talk_id": "1f0cdbfa8e", "role": "supporting", "why": "Shows failures are correlated, so independent-random models hide cascades."},
+{"talk_id": "df397a54d7", "role": "supporting", "why": "Demonstrates a computation that keeps rebuilding itself instead of trusting earlier steps or detecting damage."},
+{"talk_id": "3b92fecad4", "role": "supporting", "why": "Names dependence on expectations of system state as the root cause of risk."}
+]},
+{"id": "02", "slug": "isolation-concurrency-crash-repair", "title": "Isolation, concurrency and crash-and-repair architecture", "summary": "Reason about how isolated units that share nothing, exchange messages and let others repair them give fault tolerance and scale, and what each concurrency model costs.", "talks": [
+{"talk_id": "49f2e3018d", "role": "core", "why": "Derives fault tolerance from isolated processes on at least two machines that copy data and detect each other's failure."},
+{"talk_id": "fc4a6d2d10", "role": "core", "why": "Argues the process that finds an error may be the broken one, so it should crash and a supervisor elsewhere should repair it."},
+{"talk_id": "489611caf8", "role": "core", "why": "Makes the protected computer-like object exchanging messages the unit of design for internet-scale systems."},
+{"talk_id": "df397a54d7", "role": "core", "why": "Shows local elements with no center or global address space sorting data and recovering from damage."},
+{"talk_id": "34e720c7f6", "role": "core", "why": "Contrasts process-per-request cost with a single non-blocking thread and shows one blocking call breaks the model."},
+{"talk_id": "779662ec38", "role": "supporting", "why": "Shows a message-sending system where every part, including stack frames, is an object that can be changed while it runs."}
+]},
+{"id": "03", "slug": "state-time-and-consistency", "title": "State, time and agreement between replicas", "summary": "Reason about what isolation levels, merges and coordination guarantee, when outcomes can be deterministic without coordination, and what consistency costs across failure domains.", "talks": [
+{"talk_id": "71569fa687", "role": "core", "why": "Shows ACID and isolation names are 1970s implementation details and that cross-service serializability is equivalent to consensus."},
+{"talk_id": "8dfcecdcdf", "role": "core", "why": "Shows offline replicas converge without data loss only with unique IDs, deterministic merges and permanent tombstones."},
+{"talk_id": "3b33f5bdfa", "role": "core", "why": "Shows that with explicit time and controlled negation many executions collapse to one meaning without coordination."},
+{"talk_id": "489611caf8", "role": "supporting", "why": "Presents McCarthy's situation labels as a way to advance state functionally."},
+{"talk_id": "84a34b456f", "role": "supporting", "why": "Proposes cells that monotonically accumulate information and tolerate local contradictions."},
+{"talk_id": "4e69550e17", "role": "supporting", "why": "Argues update in place makes sharing, distribution, concurrency and caching hard."},
+{"talk_id": "49f2e3018d", "role": "supporting", "why": "Shows majority-vote replication hides disagreement and two replicas cannot tell if the survivor is current."}
+]},
+{"id": "04", "slug": "evidence-testing-and-proof", "title": "Evidence, testing and the limits of what a check proves", "summary": "Reason about what a passing test, a matching pattern, a proof or a customer claim does and does not establish, and how to generate stronger evidence automatically.", "talks": [
+{"talk_id": "1f0cdbfa8e", "role": "core", "why": "Makes execution a pure function of a seed so the simulator injects all faults on purpose and every bug replays."},
+{"talk_id": "dbc4c7e521", "role": "core", "why": "Argues only test execution is automated and test creation must be automated to reach unknown unknowns."},
+{"talk_id": "5a60393fdf", "role": "core", "why": "Shows example tests cover a few points, while property tests and contracts cover regions and localize failures."},
+{"talk_id": "dc93eb83f7", "role": "core", "why": "Shows agreement to many digits is evidence that asks for an explanation, not proof."},
+{"talk_id": "3cbdd23dbf", "role": "core", "why": "Tests founders' claims against placements, real users and real numbers instead of cheap signals."},
+{"talk_id": "7d767c7a79", "role": "core", "why": "Shows intuition covers only easy cases and that the hard case needs the formal tool the student skipped."},
+{"talk_id": "e2d918fc17", "role": "supporting", "why": "Shows that passing every test on every platform is no evidence about a contract violation without checking tools."},
+{"talk_id": "fc4a6d2d10", "role": "supporting", "why": "Argues a proof shows self-consistency, not that the program solves the real problem."}
+]},
+{"id": "05", "slug": "simplicity-coupling-and-composition", "title": "Simplicity as fewer interactions: coupling and composition", "summary": "Reason about complexity as interaction between parts, and about which design habits push complexity onto neighbours versus compose through data.", "talks": [
+{"talk_id": "4621c57359", "role": "core", "why": "Defines simple as not compound and shows complexity comes from interactions, not counts."},
+{"talk_id": "4e69550e17", "role": "core", "why": "Reads setters, APIs over data and DSLs as ways to make others depend on you."},
+{"talk_id": "63b9fd99c3", "role": "core", "why": "Shows narrowing what a function accepts, not splitting it into helpers, shrinks what you must hold in your head."},
+{"talk_id": "0e9de94b69", "role": "core", "why": "Argues the field has outgrown human understanding and must be cut to a few small understandable things."},
+{"talk_id": "d1169a82d4", "role": "supporting", "why": "Composes domain models from products and choices so rules live in the design."},
+{"talk_id": "f2aeb9e9c5", "role": "supporting", "why": "Replaces accumulators with independent pieces combined by associative operators."}
+]},
+{"id": "06", "slug": "representation-shapes-reasoning", "title": "How representation and contracts shape what you can reason about", "summary": "Reason about how the choice of representation, type or contract decides which errors are expressible, which optimizations are possible and which strategies stay open.", "talks": [
+{"talk_id": "962bfd0385", "role": "core", "why": "Shows a derivative is a linear map and that forward mode, reverse mode and backprop are representations of it."},
+{"talk_id": "d1169a82d4", "role": "core", "why": "Shows types as sets of values make illegal states unrepresentable and force precise business questions."},
+{"talk_id": "f2aeb9e9c5", "role": "core", "why": "Shows that saying what to compute defers the sequential or parallel decision to the compiler."},
+{"talk_id": "e2d918fc17", "role": "core", "why": "Gives four principles for when a narrow contract is justified and shows a defined result can still be wrong."},
+{"talk_id": "3b33f5bdfa", "role": "supporting", "why": "Treats program meaning as the data that makes the program true."},
+{"talk_id": "84a34b456f", "role": "supporting", "why": "Replaces one-answer variables with cells that accumulate partial information with provenance."},
+{"talk_id": "78d2514fad", "role": "supporting", "why": "Shows the VM optimizes code abstraction but every object pays for identity in data abstraction."},
+{"talk_id": "15fc271324", "role": "supporting", "why": "Argues abstraction layers are how small human effort reaches very large computation."}
+]},
+{"id": "07", "slug": "immediate-feedback-for-creators", "title": "Immediate feedback between a change and its effect", "summary": "Reason about how the delay and hiddenness between an action and its visible result limit creation, debugging and learning, and how tools remove them.", "talks": [
+{"talk_id": "c5b0990088", "role": "core", "why": "Argues creators need no delay and nothing hidden between a change and its visible effect."},
+{"talk_id": "779662ec38", "role": "core", "why": "Shows a live system with a one-to-two-second turnaround where compiling and debugging happen while it runs."},
+{"talk_id": "24d403c263", "role": "supporting", "why": "A two-second shell loop that showed compiler output grew into a widely used service."},
+{"talk_id": "dbc4c7e521", "role": "supporting", "why": "Frames testing as shrinking the delay between causing a bug and fixing it."},
+{"talk_id": "605919292f", "role": "supporting", "why": "Argues tools that give agency and get adapted locally move faster than changing human nature."},
+{"talk_id": "85425dbda8", "role": "supporting", "why": "Argues for gradual learning where users use a pattern before they learn its name."}
+]},
+{"id": "08", "slug": "physical-limits-and-scaling-laws", "title": "Physical limits, scaling laws and growth curves", "summary": "Reason about how exponents, energy density, cascading S-curves and hardware cost set what growth and speedup are possible.", "talks": [
+{"talk_id": "042978b843", "role": "core", "why": "Shows fossil share barely moved and that energy, unlike electronics, improves at 1.5 to 3 percent a year."},
+{"talk_id": "0cd6d23b58", "role": "core", "why": "Shows sublinear and superlinear scaling exponents decide between leveling off and a finite time singularity."},
+{"talk_id": "15fc271324", "role": "core", "why": "Shows Moore's Law as a cascade of diminishing-return curves, each limit replaced by a different innovation."},
+{"talk_id": "0e9de94b69", "role": "supporting", "why": "Compares algorithm and language speedups with the larger gain from waiting for hardware."},
+{"talk_id": "13e23c7caf", "role": "supporting", "why": "Argues hardware does most of the speedup, so tuning code is often the wrong lever."},
+{"talk_id": "34e720c7f6", "role": "supporting", "why": "Compares tens of megabytes per process with about one kilobyte per connection."},
+{"talk_id": "dbc4c7e521", "role": "supporting", "why": "Argues exponential growth signals an early technology, not a special one."},
+{"talk_id": "7d767c7a79", "role": "supporting", "why": "Shows one good combinatorial idea can remove six orders of magnitude of cost."}
+]},
+{"id": "09", "slug": "incentives-dependence-and-social-structure", "title": "Incentives, dependence and social structure shape outcomes", "summary": "Reason about how outcomes follow from who depends on whom, what sanctions are possible and how peer ties and choice architecture shape behaviour, rather than from individual virtue.", "talks": [
+{"talk_id": "1a05fb1313", "role": "core", "why": "Shows lawful dependence on funders bends policy without anyone breaking a law."},
+{"talk_id": "aefc10d130", "role": "core", "why": "Shows a breached authority faces no sanction because dropping it breaks a large share of the internet."},
+{"talk_id": "3b92fecad4", "role": "core", "why": "Argues policy must bound dependence and make liability and fallbacks real."},
+{"talk_id": "fd8e231c5f", "role": "core", "why": "Shows proprietary kernels below Linux hold more privilege and vendor fixes do not reach deployed machines."},
+{"talk_id": "23e7306d8f", "role": "core", "why": "Shows behaviour changes through strong-tie peer reinforcement, so the lever is the pattern of links."},
+{"talk_id": "a327da4180", "role": "core", "why": "Explains open source hurt as predictable from lineages and choice architecture, fixed by designing reachable states."},
+{"talk_id": "9a79dc2e94", "role": "core", "why": "Separates principles from values and shows clever slogans and disregard of law produce harm."},
+{"talk_id": "605919292f", "role": "core", "why": "Argues tools and local adaptation, not fixing human nature, produce durable change."},
+{"talk_id": "85425dbda8", "role": "core", "why": "Explains low adoption of typed functional languages by audience, messaging and culture rather than idea quality."},
+{"talk_id": "3cbdd23dbf", "role": "supporting", "why": "Shows cheap signals such as recruiter interest do not validate a business model."}
+]},
+{"id": "10", "slug": "software-over-time", "title": "Software over time: compatibility, intent and evolvability", "summary": "Reason about why long-lived software values compatibility and evolvability over local improvement, and how intent is lost or kept across generations of maintainers.", "talks": [
+{"talk_id": "78d2514fad", "role": "core", "why": "Treats compatibility as the platform's asset, so with millions of users no change is minor and doing nothing can be correct."},
+{"talk_id": "e771c95e73", "role": "core", "why": "Argues code outlives its authors and intent must be passed on as narrative."},
+{"talk_id": "84a34b456f", "role": "core", "why": "Names evolvability, not correctness, as the real problem for computer engineers."},
+{"talk_id": "13e23c7caf", "role": "core", "why": "Shows important ideas were buried under bloat and lock-in, and one-way links break when pages move."},
+{"talk_id": "e2d918fc17", "role": "supporting", "why": "Requires a new contract to be compatible with existing code and shows violations stay latent until infrastructure changes."},
+{"talk_id": "0e9de94b69", "role": "supporting", "why": "Argues version numbers cannot guarantee compatibility and users reject changes they must relearn."}
+]}
+]}

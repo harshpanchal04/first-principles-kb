@@ -1,0 +1,14 @@
+.env
+*.env
+.venv*/
+__pycache__/
+*.pyc
+data/mastery.db*
+data/pipeline.db-wal
+data/pipeline.db-shm
+data/logs/
+data/raw_captions/
+data/segments/
+data/transcripts/
+data/chunks/
+data/work/*.part*
